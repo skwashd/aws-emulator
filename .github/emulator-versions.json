@@ -1,15 +1,15 @@
 {
   "include": [
     {
-      "emulator_version": "1.0.533",
-      "sha256_amd64": "50292801b9ed721aaa0cc3d3784cd0aa978752402877a6a5da65b1ffc5872e90",
-      "sha256_arm64": "4755874897d88db7295a636eef927948bd9176eff34ac4c548b39bd0f5a72634",
+      "emulator_version": "1.0.1354",
+      "sha256_amd64": "8253fc2aefe420d337d05e47c97779b584bdc8e71b5b44938b6155853158ec29",
+      "sha256_arm64": "e1c7e418ab5675dafaa883a26c58bd3f2c36493782f490c16020359aa957fe2e",
       "latest": true
     },
     {
-      "emulator_version": "1.0.531",
-      "sha256_amd64": "37a6111ea09463237d61d1f79dec1d981b1c10958f70d54d9aa52f7630674b7c",
-      "sha256_arm64": "d68a239fe4979fe3cfa6707c0ebd1a7cedf508ed8ca0c26e37a2ac402f25cfd8",
+      "emulator_version": "1.0.1353",
+      "sha256_amd64": "33185fa769b2d7dc7d482427201e18302a9e5b6ab7dcdc16b3ddeadb040e6e5e",
+      "sha256_arm64": "61add4ddfa0451789ad553741e761cb1075b6bb394ac59bfe07826b0a0722759",
       "latest": false
     }
   ]
